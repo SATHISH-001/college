@@ -1,0 +1,24 @@
+.admin-menu .admin-page-header {
+  background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+}
+
+.admin-menu table img {
+  transition: transform 0.2s ease-in-out;
+}
+
+.admin-menu table img:hover {
+  transform: scale(1.1);
+}
+
+.admin-menu .table th {
+  border-top: none;
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.admin-menu .card {
+  border: none;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
